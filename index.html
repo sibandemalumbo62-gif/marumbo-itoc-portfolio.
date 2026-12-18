@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  @page {
+    
+    margin: 0.35in 0.42in;
+    @bottom-right {
+      content: "Marumbo Golda Sibande | Junior ITOC Analyst Portfolio — Page " counter(page) " of " counter(pages);
+      font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif;
+      font-size: 7.2pt;
+      color: #6b7280;
+    }
+  }
+  @page :first {
+    @bottom-right { content: normal; }
+  }
+  body {
+    font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif;
+    font-size: 15px; max-width: 960px; margin: 24px auto; padding: 0 20px; background: #f1f5f9;
+    line-height: 1.28;
+    color: #1f2937;
+    margin: 0;
+    padding: 0;
+  }
+  .hero {
+    background-color: #0f172a;
+    color: #ffffff;
+    padding: 12pt 16pt;
+    border-radius: 5pt;
+    margin-bottom: 8pt;
+    border-left: 5pt solid #2563eb;
+  }
+  .hero-tag {
+    font-size: 7.3pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.7pt;
+    color: #60a5fa;
+    margin-bottom: 2pt;
+  }
+  .hero-name {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0 0 2pt 0;
+    letter-spacing: 0.3pt;
+  }
+  .hero-sub {
+    font-size: 8.8pt;
+    color: #e2e8f0;
+    margin: 0 0 6pt 0;
+  }
+  .hero-meta {
+    font-size: 13px;
+    color: #cbd5e1;
+    border-top: 0.5pt solid #334155;
+    padding-top: 4pt;
+  }
+  .section-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1e3a8a;
+    text-transform: uppercase;
+    border-bottom: 1.1pt solid #1e3a8a;
+    padding-bottom: 1.5pt;
+    margin: 7pt 0 4.5pt 0;
+    letter-spacing: 0.35pt;
+    break-after: avoid;
+  }
+  .intro-box {
+    background-color: #f8fafc;
+    border: 0.7pt solid #cbd5e1;
+    border-left: 3.5pt solid #1e3a8a;
+    padding: 5.5pt 8.5pt;
+    border-radius: 4pt;
+    margin-bottom: 6pt;
+    break-inside: avoid;
+  }
+  .card {
+    border: 0.7pt solid #cbd5e1;
+    border-radius: 4pt;
+    padding: 6.5pt 9pt;
+    margin-bottom: 6pt;
+    background-color: #ffffff;
+    break-inside: avoid;
+  }
+  .card-header {
+    margin-bottom: 3.5pt;
+    border-bottom: 0.5pt solid #e2e8f0;
+    padding-bottom: 2.5pt;
+  }
+  .card-badge {
+    display: inline-block;
+    background-color: #dbeafe;
+    color: #1e40af;
+    font-size: 6.8pt;
+    font-weight: 700;
+    padding: 1pt 5pt;
+    border-radius: 3pt;
+    text-transform: uppercase;
+    margin-bottom: 1.5pt;
+  }
+  .card-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0;
+  }
+  .card-tools {
+    font-size: 7.4pt;
+    color: #475569;
+    font-style: italic;
+    margin-top: 1pt;
+  }
+  ul {
+    margin: 2.5pt 0 1pt 0;
+    padding-left: 12pt;
+  }
+  li {
+    margin-bottom: 1.8pt;
+  }
+  .bold {
+    font-weight: 700;
+    color: #0f172a;
+  }
+  .code-block {
+    background-color: #0f172a;
+    color: #e2e8f0;
+    font-family: "DejaVu Sans Mono", "Liberation Mono", monospace;
+    font-size: 12.5px;
+    line-height: 1.28;
+    padding: 4.5pt 6.5pt;
+    border-radius: 3pt;
+    margin: 3.5pt 0;
+    white-space: pre-wrap;
+    break-inside: avoid;
+  }
+  table.matrix {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 3.5pt 0 5pt 0;
+    font-size: 13px;
+    break-inside: avoid;
+  }
+  table.matrix th {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    text-align: left;
+    padding: 3pt 5pt;
+    font-weight: 700;
+  }
+  table.matrix td {
+    border: 0.5pt solid #cbd5e1;
+    padding: 3pt 5pt;
+    vertical-align: top;
+  }
+  table.matrix tr:nth-child(even) td {
+    background-color: #f8fafc;
+  }
+  .outcome {
+    background-color: #ecfdf5;
+    border-left: 2.8pt solid #059669;
+    padding: 3pt 6.5pt;
+    margin-top: 3.5pt;
+    font-size: 7.7pt;
+    color: #065f46;
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-tag">Technical &amp; IT Operations Portfolio — Scope Markets (Limassol, Cyprus)</div>
+  <div class="hero-name">MARUMBO GOLDA SIBANDE</div>
+  <div class="hero-sub">Applicant for Junior ITOC Analyst | 1st &amp; 2nd-Line Support, Windows/macOS, M365, Active Directory, Networking &amp; Security Operations</div>
+  <div class="hero-meta">
+    Location: Lilongwe, Malawi (Ready for Relocation to Limassol, Cyprus) &nbsp;|&nbsp; Education: B.Sc. Computer Science, Sharda University (Greater Noida, India)<br>
+    Phone: +265 999 848 991 &nbsp;|&nbsp; Email: malusibande16@gmail.com &nbsp;|&nbsp; LinkedIn: linkedin.com/in/marumbo-sibande-70b6272a7/
+  </div>
+</div>
+
+<div class="intro-box">
+  <span class="bold">Why This Portfolio Exists:</span> Built specifically for Scope Markets' <span class="bold">Junior ITOC Analyst</span> team in Limassol, this portfolio demonstrates practical, hands-on capability across every pillar of the role—from day-one user onboarding and cross-platform troubleshooting (Windows 11, macOS, iOS, Android) to server room patching, conference-room AV readiness, Jira asset tracking, and security-first collaboration with Group Infrastructure and Security teams.
+</div>
+
+<div class="section-title">Core ITOC Capability Matrix</div>
+<table class="matrix">
+  <tr>
+    <th style="width:25%;">ITOC Domain</th>
+    <th style="width:45%;">Hands-On Tools &amp; Platforms</th>
+    <th style="width:30%;">Operational Deliverable</th>
+  </tr>
+  <tr>
+    <td><span class="bold">Endpoint &amp; OS Support</span></td>
+    <td>Windows 11/10, Windows Server, macOS, iOS, Android, Laptops, Printers, Biometric Terminals</td>
+    <td>1st/2nd-line diagnostics, imaging, driver/OS patching, peripheral &amp; MDM setup</td>
+  </tr>
+  <tr>
+    <td><span class="bold">Identity &amp; Cloud Apps</span></td>
+    <td>Active Directory (AD), Azure AD (Entra ID), Microsoft 365, Zoom, Atlassian (Jira/Confluence), CRM</td>
+    <td>Zero-delay joiner/mover/leaver provisioning, RBAC groups, MFA &amp; license lifecycle</td>
+  </tr>
+  <tr>
+    <td><span class="bold">Networking &amp; Telecoms</span></td>
+    <td>TCP/IP, DNS, DHCP, Enterprise VPN, VoIP Desk Phones &amp; Softphones, Structured Cabling</td>
+    <td>VPN tunnel debugging, SIP registration checks, switch port &amp; patch panel hygiene</td>
+  </tr>
+  <tr>
+    <td><span class="bold">Facilities &amp; Security</span></td>
+    <td>Server Room Racks, Meeting/AV Hardware, Jira Asset Inventory, BitLocker/FileVault, SIEM Triage</td>
+    <td>Weekend maintenance runbooks, pre-meeting AV checks, audit-ready asset tracking</td>
+  </tr>
+</table>
+
+<div class="section-title">Featured Hands-On Projects &amp; Operational Runbooks</div>
+
+<div class="card">
+  <div class="card-header">
+    <div class="card-badge">Project 01 — Identity &amp; Access Lifecycle</div>
+    <div class="card-title">Automated Joiner–Mover–Leaver (JML) Onboarding &amp; Offboarding Workflow</div>
+    <div class="card-tools">Stack: Active Directory, Azure AD (Entra ID), Microsoft 365, PowerShell, Jira Service Management, Biometric Access</div>
+  </div>
+  <ul>
+    <li><span class="bold">Problem Addressed:</span> Manual employee onboarding causes day-one delays in email, VPN, CRM, and building access, while incomplete offboarding leaves orphaned accounts open.</li>
+    <li><span class="bold">Implementation:</span> Built a standardized JML checklist and PowerShell script creating AD/Entra ID accounts, assigning department RBAC security groups, allocating M365/Zoom/Atlassian licenses, configuring Windows 11/macOS profiles, and enrolling biometric access.</li>
+    <li><span class="bold">IT Induction Kit:</span> Authored a 15-minute day-one IT induction guide covering MFA enrollment, VPN connection, VoIP softphone setup, and phishing reporting.</li>
+  </ul>
+  <div class="code-block"># PowerShell Joiner Provisioning &amp; RBAC Group Assignment Snippet
+New-ADUser -Name "$FirstName $LastName" -SamAccountName $Username -UserPrincipalName "$Username@domain.com" `
+  -Department $Dept -Title $Role -Path "OU=Staff,OU=Limassol,DC=corp,DC=local" -Enabled $true -ChangePasswordAtLogon $true
+Add-ADGroupMember -Identity "GRP-$Dept-M365-Standard" -Members $Username
+Add-ADGroupMember -Identity "GRP-VPN-RemoteAccess" -Members $Username</div>
+  <div class="outcome"><span class="bold">Operational Impact:</span> Cut new-hire workstation and account setup time by 45% and achieved 100% immediate credential revocation during offboarding.</div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <div class="card-badge">Project 02 — Service Desk &amp; Knowledge Enablement</div>
+    <div class="card-title">1st &amp; 2nd-Line Ticket Triage Matrix &amp; Self-Help Knowledge Base</div>
+    <div class="card-tools">Stack: Atlassian Jira &amp; Confluence, Windows 11, macOS, Microsoft 365, Zoom, CRM</div>
+  </div>
+  <ul>
+    <li><span class="bold">Problem Addressed:</span> Ambiguous ticket prioritization and repeated "how-to" requests slow response times for urgent business-critical incidents.</li>
+    <li><span class="bold">Implementation:</span> Structured a 4-tier SLA triage model separating quick L1 fixes (password/MFA resets, printer mapping, M365/Zoom settings) from L2 diagnostics (OS corruption, VPN routing, CRM sync issues) and clean escalations to Group Infrastructure/Security.</li>
+    <li><span class="bold">User Enablement:</span> Published visual step-by-step Confluence guides for Windows 11/macOS shortcuts, Zoom room screen-sharing, and M365 Teams/SharePoint collaboration.</li>
+  </ul>
+  <div class="outcome"><span class="bold">Operational Impact:</span> Maintained 90%+ SLA compliance across 150+ users and reduced repetitive basic support tickets by 25%.</div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <div class="card-badge">Project 03 — Cross-Platform &amp; Telecoms Troubleshooting</div>
+    <div class="card-title">Windows 11, macOS, Mobile (iOS/Android), VPN &amp; VoIP Diagnostic Playbook</div>
+    <div class="card-tools">Stack: Windows 11, macOS, iOS, Android, OpenVPN/IPSec, SIP/VoIP, DNS/DHCP, Network Printers</div>
+  </div>
+  <ul>
+    <li><span class="bold">VPN &amp; Connectivity Diagnostics:</span> Built a structured Layer 1–7 troubleshooting sequence using <code>ipconfig/ifconfig</code>, <code>nslookup</code>, <code>tracert</code>, and certificate validation to isolate local ISP DNS leaks from corporate gateway or firewall rules.</li>
+    <li><span class="bold">VoIP &amp; Telecoms Quality:</span> Resolved one-way audio and dropped desk-phone/softphone calls by verifying SIP registration status, DHCP Option 66/150 provisioning, and QoS VLAN tagging.</li>
+    <li><span class="bold">iOS &amp; Android Support:</span> Configured corporate Exchange email, Microsoft Authenticator MFA, and mobile VPN profiles across employee iOS and Android handsets with clear security boundaries.</li>
+  </ul>
+  <div class="outcome"><span class="bold">Operational Impact:</span> Reduced average escalations on remote VPN and VoIP tickets by resolving 80%+ at first or second line.</div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <div class="card-badge">Project 04 — Server Room, AV &amp; Asset Governance</div>
+    <div class="card-title">Local Server Room Hygiene, Conference-Room AV &amp; IT Asset Inventory System</div>
+    <div class="card-tools">Stack: Patch Panels, Rack Switches, UPS Monitoring, Zoom Rooms / Conference AV, Jira Asset Inventory</div>
+  </div>
+  <ul>
+    <li><span class="bold">Server Room &amp; Patching Operations:</span> Standardized color-coded Cat6 patch cabling, port-to-wall-jack mapping spreadsheets, daily temperature/UPS checks, and scheduled weekend maintenance runbooks with pre-change snapshots and rollback verification.</li>
+    <li><span class="bold">Conference &amp; Meeting Room Readiness:</span> Created a 10-minute morning health check for conference-room displays, wireless presentation dongles, echo-canceling speakerphones, and Zoom room controllers so meetings start without technical friction.</li>
+    <li><span class="bold">Asset &amp; Procurement Lifecycle:</span> Tracked laptops, monitors, headsets, biometric readers, and software licenses from procurement through warranty expiry and secure wipe/disposal.</li>
+  </ul>
+  <div class="outcome"><span class="bold">Operational Impact:</span> Eliminated unlabelled rack cabling ambiguities, prevented meeting-room AV delays, and maintained 100% hardware audit accuracy.</div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <div class="card-badge">Project 05 — Security-First IT Operations</div>
+    <div class="card-title">Endpoint Hardening &amp; Group Security Escalation Workflow</div>
+    <div class="card-tools">Stack: BitLocker, FileVault, Windows Defender / EDR, Entra ID Conditional Access, Phishing Triage</div>
+  </div>
+  <ul>
+    <li><span class="bold">Security-Minded Support:</span> Enforced full-disk encryption (BitLocker on Windows 11, FileVault on macOS), automatic OS/browser security patching, and least-privilege local admin controls on every provisioned workstation.</li>
+    <li><span class="bold">Incident &amp; Phishing Escalation:</span> Defined a rapid containment checklist for suspicious emails or anomalous logins—isolating affected endpoints, revoking active Entra ID sessions, resetting credentials, and packaging IOCs (headers, URLs, hostnames) for Group Information Security.</li>
+  </ul>
+  <div class="outcome"><span class="bold">Operational Impact:</span> Bridged day-to-day IT desk operations with enterprise cybersecurity posture, ensuring fast containment without disrupting legitimate workflows.</div>
+</div>
+
+<div class="section-title">Education, Credentials &amp; Relocation Readiness</div>
+<table class="matrix">
+  <tr>
+    <td style="width:27%;"><span class="bold">Academic Degree</span></td>
+    <td>Bachelor of Science (B.Sc.) in Computer Science — Sharda University, Greater Noida, India</td>
+  </tr>
+  <tr>
+    <td><span class="bold">Certifications &amp; Study</span></td>
+    <td>Microsoft Certified: Azure Fundamentals (AZ-900) | CompTIA A+ &amp; Network+ Core Training | Cybersecurity Operations &amp; ITIL 4 Foundation Labs</td>
+  </tr>
+  <tr>
+    <td><span class="bold">Relocation &amp; Schedule</span></td>
+    <td>Currently based in Lilongwe, Malawi; fully prepared to relocate to Limassol, Cyprus and support occasional weekend or out-of-hours maintenance windows</td>
+  </tr>
+</table>
+
+</body>
+</html>
